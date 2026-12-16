@@ -44,12 +44,6 @@ Spring Boot REST API for managing **Developers**, **Skills**, **Projects**, and 
 
 ## Endpoints
 
-### Health
-| Method | Path | Description | Status Codes |
-|---|---|---|---|
-| `GET` | `/health` | Basic health message | `200 OK` |
-| `GET` | `/api/v1/status` | Service metadata & timestamp | `200 OK` |
-
 ### Developer Module (`/api/v1/developers`)
 | Method | Path | Description | Status Codes |
 |---|---|---|---|
