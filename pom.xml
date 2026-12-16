@@ -55,6 +55,13 @@
 			<!-- scope=runtime: needed at runtime, not at compile time -->
 		</dependency>
 
+		<!-- In-memory database for automated integration tests -->
+		<dependency>
+			<groupId>com.h2database</groupId>
+			<artifactId>h2</artifactId>
+			<scope>test</scope>
+		</dependency>
+
 	</dependencies>
 
 	<build>

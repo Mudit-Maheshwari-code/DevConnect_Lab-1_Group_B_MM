@@ -1,0 +1,79 @@
+package com.devconnect.DevConnect.dto;
+
+import com.devconnect.DevConnect.model.MemberRole;
+
+import java.time.LocalDateTime;
+
+/**
+ * Bounded response DTO for a ProjectMember returned inside Project responses.
+ */
+public class ProjectMemberResponseDto {
+
+    private Long id;
+    private Long developerId;
+    private String developerName;
+    private String developerEmail;
+    private MemberRole memberRole;
+    private LocalDateTime joinedAt;
+
+    public ProjectMemberResponseDto() {
+    }
+
+    public ProjectMemberResponseDto(Long id, Long developerId, String developerName,
+                                    String developerEmail, MemberRole memberRole, LocalDateTime joinedAt) {
+        this.id = id;
+        this.developerId = developerId;
+        this.developerName = developerName;
+        this.developerEmail = developerEmail;
+        this.memberRole = memberRole;
+        this.joinedAt = joinedAt;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Long getDeveloperId() {
+        return developerId;
+    }
+
+    public void setDeveloperId(Long developerId) {
+        this.developerId = developerId;
+    }
+
+    public String getDeveloperName() {
+        return developerName;
+    }
+
+    public void setDeveloperName(String developerName) {
+        this.developerName = developerName;
+    }
+
+    public String getDeveloperEmail() {
+        return developerEmail;
+    }
+
+    public void setDeveloperEmail(String developerEmail) {
+        this.developerEmail = developerEmail;
+    }
+
+    public MemberRole getMemberRole() {
+        return memberRole;
+    }
+
+    public void setMemberRole(MemberRole memberRole) {
+        this.memberRole = memberRole;
+    }
+
+    public LocalDateTime getJoinedAt() {
+        return joinedAt;
+    }
+
+    public void setJoinedAt(LocalDateTime joinedAt) {
+        this.joinedAt = joinedAt;
+    }
+}
