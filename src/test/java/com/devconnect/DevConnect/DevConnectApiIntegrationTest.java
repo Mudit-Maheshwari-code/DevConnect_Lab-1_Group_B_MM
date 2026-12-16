@@ -1,7 +1,6 @@
 package com.devconnect.DevConnect;
 
 import com.devconnect.DevConnect.repository.DeveloperRepository;
-import com.devconnect.DevConnect.repository.ProjectMemberRepository;
 import com.devconnect.DevConnect.repository.ProjectRepository;
 import com.devconnect.DevConnect.repository.SkillRepository;
 import org.junit.jupiter.api.BeforeEach;
@@ -25,9 +24,6 @@ class DevConnectApiIntegrationTest {
     private WebApplicationContext webApplicationContext;
 
     @Autowired
-    private ProjectMemberRepository projectMemberRepository;
-
-    @Autowired
     private ProjectRepository projectRepository;
 
     @Autowired
@@ -41,7 +37,6 @@ class DevConnectApiIntegrationTest {
     @BeforeEach
     void setUp() {
         mockMvc = MockMvcBuilders.webAppContextSetup(webApplicationContext).build();
-        projectMemberRepository.deleteAll();
         projectRepository.deleteAll();
         developerRepository.deleteAll();
         skillRepository.deleteAll();

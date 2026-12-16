@@ -1,7 +1,6 @@
 package com.devconnect.DevConnect.repository;
 
 import com.devconnect.DevConnect.model.Project;
-import com.devconnect.DevConnect.model.ProjectStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
@@ -14,12 +13,6 @@ import java.util.List;
  */
 @Repository
 public interface ProjectRepository extends JpaRepository<Project, Long> {
-
-    List<Project> findByOwnerDeveloperId(Long ownerId);
-
-    List<Project> findByStatus(ProjectStatus status);
-
-    boolean existsByTitleIgnoreCaseAndOwnerDeveloperId(String title, Long ownerId);
 
     /**
      * Finds distinct projects where either the project owner or an enrolled project member

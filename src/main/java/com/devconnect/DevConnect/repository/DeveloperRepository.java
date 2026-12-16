@@ -7,25 +7,12 @@ import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
-import java.util.Optional;
 
 /**
  * DeveloperRepository provides all database operations for Developer entities.
  */
 @Repository
 public interface DeveloperRepository extends JpaRepository<Developer, Long> {
-
-    Optional<Developer> findByEmail(String email);
-
-    Optional<Developer> findByEmailIgnoreCase(String email);
-
-    List<Developer> findByEmailContaining(String domainName);
-
-    Optional<Developer> findByPhoneNumber(String phoneNumber);
-
-    Optional<Developer> findByEmailOrPhoneNumber(String email, String phoneNumber);
-
-    boolean existsByEmailOrPhoneNumber(String email, String phoneNumber);
 
     boolean existsByEmailIgnoreCase(String email);
 
